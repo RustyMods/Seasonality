@@ -131,7 +131,7 @@ public static class Configs
         m_editArmor = ConfigManager.config("1 - Settings", "Affect Armor", Toggle.Off,
             "If on, armor will change colors based on season");
 
-        m_addSnow = ConfigManager.config("Winter", "Add Snow", Toggle.On,
+        m_addSnow = ConfigManager.config("Winter", "Add Snow", Toggle.Off,
             "If on, deep north snow will be added to objects if possible during winter, and removed if not winter.");
         m_snowBuildupSpeed = ConfigManager.config("Winter", "Snow Build Up Rate", 0.01f,
             new ConfigDescription("Snow buildup rate per frame, 0 = no snow buildup, 1 = instant max snow", new AcceptableValueRange<float>(0f, 1f)));

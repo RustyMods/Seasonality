@@ -47,6 +47,7 @@ public static class SeasonTime
     public static void Save()
     {
         if (lastSeasonChangeFileName is null) return;
+        Directory.CreateDirectory(BinFolder);
         var filePath = Path.Combine(BinFolder, lastSeasonChangeFileName);
         try
         {

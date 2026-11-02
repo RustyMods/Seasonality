@@ -1,3 +1,8 @@
+## 3.8.7
+- fixed timer not saving bin file if directory did not exist
+- add snow config default value changed to Off
+- snow buildup max value clamped to 0.26 so it only shows a little bit instead of the full amount.
+
 ## 3.8.6
 - if add snow config is turned off, snow build up is removed without needing to wait for non-winter season
 

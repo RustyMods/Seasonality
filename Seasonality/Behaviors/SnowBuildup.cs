@@ -22,8 +22,7 @@ public static class SnowBuildUp
             else
             {
                 if (wnt.m_snowBuildup >= 1f) return;
-                var value = Mathf.Max(0.26f, Mathf.Clamp01(wnt.m_snowBuildup + Configs.m_snowBuildupSpeed.Value));
-                wnt.m_nview.GetZDO().Set(ZDOVars.s_snow, value);
+                wnt.m_nview.GetZDO().Set(ZDOVars.s_snow, 0.26f);
             }
         }
         else
